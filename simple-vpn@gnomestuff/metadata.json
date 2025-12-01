@@ -1,0 +1,7 @@
+{
+  "uuid": "simple-vpn@gnomestuff",
+  "name": "Simple VPN",
+  "description": "One-click VPN connection with openconnect-sso",
+  "shell-version": ["45", "46"],
+  "version": 1
+}
